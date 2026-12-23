@@ -1,8 +1,11 @@
 
-
-<!-- ===================== HEADER ===================== -->
-
 <h1 align="center">Hi 👋, I'm Islam Ataallah</h1>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/islam-mohamed-eng/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
 <h3 align="center">
 Network Engineer | Network Security | Linux | Cloud Computing
@@ -13,8 +16,6 @@ Network Engineer | Network Security | Linux | Cloud Computing
 </p>
 
 ---
-
-<!-- ===================== ABOUT ME ===================== -->
 
 ## 👨‍💻 About Me
 
@@ -27,8 +28,6 @@ Network Engineer | Network Security | Linux | Cloud Computing
 - 🚀 Always eager to learn new technologies and improve my technical skills.
 
 ---
-
-<!-- ===================== TECHNICAL SKILLS ===================== -->
 
 ## 🛠️ Technical Skills
 
@@ -78,8 +77,6 @@ Network Engineer | Network Security | Linux | Cloud Computing
 
 ---
 
-<!-- ===================== TOOLS ===================== -->
-
 ## 💻 Tools & Technologies
 
 <p>
@@ -94,8 +91,6 @@ Network Engineer | Network Security | Linux | Cloud Computing
 
 ---
 
-<!-- ===================== TRAINING ===================== -->
-
 ## 📚 Training & Learning
 
 - **NTI Creativa Track** – Cloud Computing
@@ -107,29 +102,15 @@ Network Engineer | Network Security | Linux | Cloud Computing
 
 ---
 
-<!-- ===================== GITHUB STATS ===================== -->
-
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=IslamAtaallah&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IslamAtaallah&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-<!-- ===================== CONNECT WITH ME ===================== -->
-
-## 🤝 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/islam-mohamed-eng/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+  <img src="https://streak-stats.demolab.com?user=IslamAtaallah&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -139,7 +120,8 @@ Network Engineer | Network Security | Linux | Cloud Computing
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=IslamAtaallah&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
+
 
 
